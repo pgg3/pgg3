@@ -1,61 +1,51 @@
-# Ping Guo
+# Ping Guo (郭平)
 
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=bFWv-bAAAAAJ)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Ping-Guo-20)
-[![Personal  Website](https://img.shields.io/badge/Website-FF7139?style=flat&logo=Firefox&logoColor=white)](https://guo-ping.com/)
-[![CityU](https://img.shields.io/badge/CityU-Profile-green)](https://scholars.cityu.edu.hk/en/persons/pingguo5)
+**Chief AI Scientist**, [Hong Kong Yuwin Technology Co., Ltd.](https://yuyi-hk.com/)  
+Formerly Postdoctoral Fellow & Ph.D. in Computer Science, City University of Hong Kong (supervised by Prof. Qingfu Zhang, IEEE Fellow)
 
-## 👨‍🎓 About Me
+[**Website (`guo-ping.com`)**](https://guo-ping.com/) · [**CV (PDF)**](https://guo-ping.com/cv.pdf) · [**Project Pages (`papers.guo-ping.com`)**](https://papers.guo-ping.com/) · [**Google Scholar**](https://scholar.google.com/citations?user=bFWv-bAAAAAJ) · [**Hugging Face**](https://huggingface.co/pgg3) · [**ORCID**](https://orcid.org/0000-0001-5412-914X) · [**DBLP**](https://dblp.org/pid/33/5440-7.html) · [**LinkedIn**](https://www.linkedin.com/in/ping-guo-47730b280)
 
-Postdoctoral Fellow at the Department of Computer Science, City University of Hong Kong, working with Prof. Qingfu Zhang
-(IEEE Fellow). My research bridges evolutionary computation and machine learning to tackle complex optimization
-challenges.
+---
 
-## 🔬 Research Interests
+### Research Focus
 
-- **Evolutionary Computation**: Multi/Many-objective optimization, algorithm design
-- **Adversarial Machine Learning**: Robustness evaluation, attack generation, defense strategies
-- **LLM for Optimization**: Automated algorithm design, symbolic solution evolution
+> *I study how foundation models can reason over long sequences with **constant memory**.*
 
-## 📚 Selected Publications
+My research focuses on the **architecture and mathematical optimization theory of constant-memory foundation models**—unifying information theory, high-dimensional manifold geometry, and nonconvex Pareto optimization to compress unbounded long-horizon reasoning and multimodal perception into fixed capacity budgets:
 
-### 2025
-- **[CVPR]** MOS-Attack: A Scalable Multi-objective Adversarial Attack Framework
-[[Code]](https://github.com/pgg3/MOS-Attack)
-- **[IEEE TETCI]** Exploring the Adversarial Frontier: Quantifying Robustness via Adversarial Hypervolume
+- **Constant-Memory Sequence Architectures** — Spherical-cap zero-drift selective erasure, survival-time positional geometry, and $\mathcal{O}(1)$-memory scaling laws across 256K+ contexts.
+- **Rate-Adaptive Representations & Bounded-Budget Synthesis** — Maximum-entropy shaping, closed-form spectral alignment, and LLM-driven symbolic/kernel/RTL synthesis under strict evaluation budgets.
+- **Nonconvex Pareto Optimization & Embodied Edge Systems** — Shared-bottleneck Pareto optimization without multiplying model copies, validated on edge LLM runtimes and autonomous robots.
 
-### 2024
-- **[GECCO]** L-AutoDA: Large Language Models for Automatically Evolving Decision-based Adversarial Attacks
-[[Code]](https://github.com/pgg3/L-AutoDA)
-- **[Preprint]** CoEvo: Continual Evolution of Symbolic Solutions Using Large Language Models
-[[Code]](https://github.com/pgg3/evotoolkit)
+---
 
-### 2023
-- **[EMO]** Approximation of a Pareto Set Segment Using a Linear Model
+### Open-Source Software, Models & Embodied Systems
 
-## 🛠️ Featured Projects
+| Project | Stack / Scope | Highlights & Links |
+| :--- | :--- | :--- |
+| [**Delta-Softmax**](https://github.com/pgg3/delta-softmax) | `CUDA Triton · Metal · Qwen3.5-9B` | Key-selective erasure achieving **0.0 B/tok** memory growth across **262K** tokens (+0.38% params, beating full KV on LongBench v2) · [HF Models](https://huggingface.co/pgg3/Qwen3.5-9B-DeltaSoftmax) · [Interactive Demo](https://papers.guo-ping.com/delta-softmax/) |
+| [**vLLM-Orin**](https://github.com/YuyiRobotLab/vllm-orin-release) | `vLLM 0.19 · CUDA 12.6 · Jetson Orin` | High-throughput edge LLM inference runtime, pre-built wheels & Docker images for NVIDIA Jetson Orin (SM 8.7) · [Hugging Face](https://huggingface.co/YuyiRobot/vllm-jetson-orin) |
+| [**EvoToolkit**](https://github.com/pgg3/evotoolkit) | `Python · MIT License` | Unified library for evolutionary search and LLM-driven symbolic, algorithmic, and kernel synthesis · [Documentation](https://evotoolkit.readthedocs.io/) |
+| [**YuYiDuck**](https://yuyi-hk.com/#yuyiduck) | `MuJoCo RL · Sim-to-Real Biped` | Compact bipedal robot with staged sim-to-real gait validation, walking, turning, and autonomous fall recovery · [3D & Hardware Demo](https://yuyi-hk.com/#yuyiduck) |
+| [**Yuwin Y7**](https://yuyi-hk.com/robots/y7/) & [**U7**](https://yuyi-hk.com/robots/u7/) | `Embodied Infrastructure Robotics` | Urban rail security robot (X-ray assistance, stereo depth, 60 Hz safety shield) & 24/7 substation inspection robot (±20 mm LiDAR SLAM, ≥16 MP optical array) |
 
-### 🚀 [EvoToolkit](https://github.com/pgg3/evotoolkit)
-LLM-driven evolutionary optimization framework implementing the CoEvo methodology for continual solution evolution.
-- 🎯 Applications: Symbolic regression, algorithm discovery, automated optimization
+---
 
-### 🤖 [L-AutoDA](https://github.com/pgg3/L-AutoDA)
-Automated adversarial attack generation using Large Language Models (GECCO 2024)
-- 🏆 Conference: GECCO 2024
-- 📊 Benchmark: State-of-the-art on multiple adversarial robustness benchmarks
+### Selected Publications
 
-## 📖 Academic Service
+*\* Equal contribution; † Corresponding author. Full list of publications & BibTeX: [guo-ping.com/publications.html](https://guo-ping.com/publications.html)*
 
-**Conference Reviewer**: NIPS • ICML • ICLR • AISTATS • CEC
-
-**Journal Reviewer**: Swarm and Evolutionary Computation • Evolutionary Computation
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pgg3&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pgg3&layout=compact)
-
-## 📫 Contact
-
-- **Email**: pingguo5-c@my.cityu.edu.hk
-- **Office**: Department of Computer Science, City University of Hong Kong
+- **[arXiv 2026]** **Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling**  
+  **P. Guo**, T. Zhang, R. Zhang, X. Song, X. Lin†, M. Yuan · [[arXiv]](https://arxiv.org/abs/2612.20844) [[Project Page]](https://papers.guo-ping.com/delta-softmax/) [[Code]](https://github.com/pgg3/delta-softmax) [[Models]](https://huggingface.co/pgg3/Qwen3.5-9B-DeltaSoftmax)
+- **[CVPR 2026]** **Few-for-Many Personalized Federated Learning**  
+  **P. Guo**, T. Zhang, X. Lin, X. Li, Z.-R. Tang, Q. Zhang · [[arXiv]](https://arxiv.org/abs/2603.11992) [[CVF]](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Few-for-Many_Personalized_Federated_Learning_CVPR_2026_paper.html) [[Code]](https://github.com/pgg3/FedFew)
+- **[NeurIPS 2026]** **Quality-Diversity Optimization as Multi-Objective Optimization**  
+  X. Lin\*, **P. Guo**\*, Y. Liu, B. Xue, Q. Zhang, J. Sun · [[arXiv]](https://arxiv.org/abs/2602.00478) [[OpenReview]](https://openreview.net/forum?id=Mh007MnyEG)
+- **[NeurIPS 2026]** **Tree Sampling for Reinforcement Learning in Automated Algorithm Design with LLMs**  
+  R. Zhang, **P. Guo**†, L. Lin, Z. Lu, Q. Zhang · [[arXiv]](https://arxiv.org/abs/2611.39893) [[OpenReview]](https://openreview.net/forum?id=Doxqy5ndUy) [[Code]](https://github.com/RayZhhh/atpo-aad)
+- **[AAAI 2026]** **CoEvo: Continual Evolution of Symbolic Solutions Using Large Language Models**  
+  **P. Guo**, Q. Zhang, X. Lin · [[arXiv]](https://arxiv.org/abs/2412.18890) [[DOI]](https://doi.org/10.1609/aaai.v40i3.37160) [[Code]](https://github.com/pgg3/CoEvo)
+- **[NeurIPS 2025]** **SymRTLO: Enhancing RTL Code Optimization with LLMs and Neuron-Inspired Symbolic Reasoning**  
+  Y. Wang\*, W. Ye\*, **P. Guo**\*, Y. He\*, et al., Q. Zhang, G. Qu, A. Li · [[arXiv]](https://arxiv.org/abs/2504.10369) [[Code]](https://github.com/NellyW8/SymRTLO)
+- **[CVPR 2025]** **MOS-Attack: A Scalable Multi-Objective Adversarial Attack Framework**  
+  **P. Guo**, C. Gong, X. Lin, F. Liu, Z. Lu, Q. Zhang, Z. Wang · [[arXiv]](https://arxiv.org/abs/2501.07251) [[DOI]](https://doi.org/10.1109/CVPR52734.2025.00475) [[Code]](https://github.com/pgg3/MOS-Attack)
